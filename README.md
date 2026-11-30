@@ -1,96 +1,48 @@
 <p align="center">
-  <img width="960" src="https://kroki.io/bytefield/svg/eNrFWWuP2zYW_SuEigAzgKXy_Zh-qV_JtptJ0iYosLvIB8WWx9rYkiFpmqSD-e97ST0scWxASTqzn3xFUrzH51xeXpEX62SDPuSfkzI8JEVY5J8Qw5foomkOP6XraosYbZp2yaYK93Fxk2aoHVakN9sHjR_yqsr3_db4cEiydVj-eYP-c3WD7u7hp0hWFbq7-owCHKCrL_VP7TIw0j5sEzs7CqgR8LRJdzsU_EAwnTMCzwW8SXhwj97DZGX1ZZfYeYOfPyZfNkW8T0p0s0vXyR1-dldWRf4xCddxuc03mzKprggVP-WHeJVWX67wPaHP7toncq9x_4ngkxPg3uv3PZ-rbbL6mGbgdUL1s4l7-ziSi2cTzfrT30dgfkyquzhL93GV5tmVg41EiXZplsQFSrNNmqVVch_t4v3hONtPx1car_alJC6TMM3C_LY6vvnzPlmn8cWhSDZJUYZFsr5dJetwn7u368fLu4dQsjxLen-0BnCmG_5LYKWACChrhVe79PAmBj3vrtI1CvbxIRgKz7WspafsqD1nqq89V532n7bwX6zg79_XYeQ8hAfrIrgtdhc_gItLGN5AQkEkhXN5qFEAiGuiMaJa7LihKKRcugYidgJDu8DXlHr9tqHfL_1-Oehn2Ou3Df1-7vfzYb-Pjw3xcR8fH-LjPj4-xCd8fGKIT_j4xBCf8PGJIT7p45NDfNLHJ4f4lI9PDfEpH58a4lM-PjXEp318eohP-_j0EJ_x8ZkhPuPjM0N8xsdnhvggv_kBiqk3Qj4YMcRIiA_StRxHdEvKrmB4qPMbZFcquODTrqXZAgJsF1LXaPPSf3NIN0GR32brYccqPrTtdqUOFx-TiPEtPe__-fPpUukH_tk3OQffVfK5yTVS1amGGes8z6qwTP9K3BbS7S1TupjPF23_Jt6nO3hjn2d5CRnFAt0lVQVbpX1MsxtITxEGT8Gv0z-maDad_3P5ahEM_TJR-yVEDR0renQM_3q5EL7jF0kOO2g8KZMi3Vg315B2M39-2syvxXfPP93nt3_F62Tr-9BtmvbIo-ToYz5dTBfE9zEt0ng3KeOsDDs383x_uAUaUblKk2yVoLK6XSdZFbRpvSpg_CYv9ihw5i6ukgsMkcwu_XQusZxQrCNMkZJgKhHRxtTEmm4A4TDg30es1PAZn_cDT0ptNH0QeCTi4ltjr4dSaz2hlEVGn0FZDzAwoIeSzNmC46dDqaieECEjpdFpwEeyeyiZElMhnw6lZGSiTSQBmJoQDnCpM6nk1rTdFKtI9uWWwgjRh6jFzEzlo8ktGVR-MuJnMNp-SnnE-2LPOGHPnw6jomrCTUQ1Oom2ZbmHkGNN1OzpEEpmJkTryEgkhZgQIyKpa1NjZ9oBCoK0jxJ2y-eMnZhNcpjCRBxm0xhCREZEO5MY4kw7QIMoo2bTBqYwFpvCAhKMtICciYnDBgOI4eOwKcIhHrDFphhgo8oCciahzrQDsBhiW5g5N4sTswEtlGGHDciiTDls1qTUmXYAESN5syRDUmhVkKxTgetOBU6-QgWpWhWI4p0KwnQqCDrunzqSlWpVsOo1KhBpOhUkHa-CjbdGBRtvjQo23hoVbLyNihBLMjG6UwGLVgVicKsC0ewrVKC8U4GRToU69NwAF5BjeLMkM9GpwGmnQh16boALyJFrgXDRqSBop0Idem6AC8hHm62rG1e7uCxRYD9UzygMsdwqDLHcKgyx3CoMscxHx8tXzzYSqZVTyjZ6bNS10SN0Fz1i5KrTTQAqiTSnsPbrmgNMYqQzm7BU3myazk_MxphNHwg-nNqs5UyXn5DrxXjMPIS4XZDCxmPq8kfVFpRrCrluiGjKR8ylbD5msDSBGQVFCoOFx2vTVjFg2gEEFrceg6yhvOGLKNPxBRt4yxcIMZovWOiOpCa_ONNlEscXkXokX8TQli9iVMMX0bThyybD8XzBTtXyBbthw5fdDRu-iJZDvs7lE0cHBHrLF1cdX4x2fFE55OvsbJYRQWqS6vXlTLeSar6YHMuXxB1fUrR8CdzyBYlmNF92T2n4svtWyxfsWy1fgo-LL1tcuXWMXrqqEPZiKLleukIMKm1-9vOYayjBHn6ek7-prLYSNZjsztRh4uz_hImKiRZdqS-clNaExAem7YZoHdSoIIkcVNEzvpBz9niVvt12aVc7-xDrfj2o9JmUTCyeDqOr9KlbnKfQtiT3EBoym09nT4fQVh7SfXcqWOgQeaK2jLNsr7K9PYTwibnsfWI-PoeCTWD528-4Ewhtr7K9PYQCcvFTRqIibAK1kqHoFNaO4R7CqRX5sVU-e5yjJEHAntYPjnQwCon4k2F0Ddm2Ns8mnwWZL6fLB4jpt8I93k2EzXlhSMXxbkLK_tUEOXHAZm-l6IPDR9rcc4QEe6eP7MTN1tnTRzthGGerbV5AR7pe75J2-KcG1Id8tz51TmnP3f7x-t3yZeCfyQrCEHzr7Bj8cMQZUK6RxohxRCU8kPOZXykmZyfChf0N8fzVsJp6ur7DOvqxd3ZxUcT2iJQiQtiI42ZIlt_6D1ZpsbI3kVcrkF04byvr2l1hFvVJ9vBLwI8VgZtgIQ5ZP1joic-I0UfVJLJ3YcGb12_fBSfO5ankW631WbEFVVieuhnQ3382z5q1RjXz_jH5nsN5G4jwj9---f2XVy_Q7PXrdwj9iND1v97-9tI74TbuBvJxIHjrNnEE1IsRXU9fTV8sr5ev3qG3y9__-GW-BG0u0UVm37AX8tTwy_8BJ1WU_w==" alt="Matin Amouzadeh · Java backend. A reservation signal reaches the hotel and two room windows light up." />
+  <a href="https://github.com/MatinAmouzadeh">
+    <picture>
+      <source media="(max-width: 680px)" srcset="https://kroki.io/bytefield/svg/eNrNWVtv2zYU_iuEigIxIGqkqJv9FNux1wxJk9kJMGzoA2PRtlZJNCg5jWv4d-19v2wkJTvyRUlauHMTIKIo8vA798OTs5CNwQN_YhmcMQEF_wJw46ychF-iMJ8Cx0HFVMzGOUyomEQpKKdENJnuzj3wPOdJZZLOZiwNYfY4AX-1JmC5AvIpV2blUNAwovGv6sHSHCxbUQiMKaO5AVqjJ2D4_ns1WgDDIWok5BR6b-i9Wc5ncgcfjzOWAwOp72oOjnjM5cJ3jm0T7KvFn_aXE29vvd3FHezUrPf36eMAy5-a9Rgd2IDQBerrDWpHHKWMih3mR1yKTMidT7jk6cneUFus5xZyLnizIPp9FzvNGqBOcGB9gOz-NzDW73d7HikYU1sEGyl-pAKxAls8CpOSigzky5Qp85FqILZSq1xpu3IwjuJYCapTlewzNa-g5lWo2VvU7A01vKE2F_HZO2VTDQ1b8M9MHuES-8KuyGQRM2WTxvlnthgLmrAMcPEQ5cux4MkyFzTNxlwkLcFzmrMzGIRs0ljlfP8TLj6trGI_TaOE5hFPW_odYJwBRjMGoxTyeQ6idBylUc4AjXMmUklhVcHwICTwKVui96YS_JLP6CjKFy0LByu3-u4ReeKUxrxyYLkZECs4fObqPGHSAc9mgo2ZyKBg4XzEQphwvb94bSwLTsxd8ilP2WplaAGOIjFSEtReq1WpnLZQrnSeZ9WWtghaJXJgSFbU8phmmfR9ecRaKS_TJJazR7XcmLOn0mBIs7AY4lpudXW762hMPM1hFn2VBtG0vPXEmCZRLDfNIymIlGcSKDOH_Ws5hgM2mcdUmF2eZlxCNjcr1ru_lLbouUhOxSyXWoVqRZROpCNYnithGreDm_7lVQ-AXwA4v27fXX5sX9_c_9m-6H0wdniwnYKHoMpvu4963jYHxNllIFtkOUvgPDKHbMIZuL8020LGWzOTJgszJqLxLmofuwdQQ2ypuGhcS8WnoJ3w-VcasukeUrf0dvzsfe-6zY7fwdtQsX8EqC5CCtNv9JGCBzr6LBMNCNkji7kOoDXQtPmU0Nrdpt_chXYMKToFtC5PZnMpSJCNZIQfMZDl81CG-gLcTPqmBCdj_rXtAuziKfbQBpxyrq14he2-3dzMlAlaB9ZyRqWTEZ0BQ_B5Gm7P_82l3soPe06ykY3vv-Yj7v_pI937waD38Q70b7r3wzqF2gi97BbY2ffs77E2V6v0A89ZDBKa0glLVNYuSGW18OzXXIEcz94GveEdaN9eZuDff8AFzemDjPnSJ7Jokho7qXQDUIfI0pp8UkmmOu6oXIorLmM7suppVg3Tl0UiORB6PWytj3C3o-8hJdlHkIKnTUEhgDQdTVVlkkRhGLNNmFBxZ6c-QYfkgNERBYFd76eSxHAmlJt1OM9rjcILfrhRBM7pRXG9GP5-VW8SVSn8MJP4GeSgnKP_RyEIeUtrbWpaYOhhrOpaQprAxn6juHRsFWeorM3Q-opWm8Y8n_gH09ihmm-HrEPqs6NDXLuzRxZZlaNCmk2pEFQJHWyuhZUs7PkWQiaSf2JnPao9MfCcprwjHS8fV4C4gYVskxDLRbEscz3TPhUSjcHUeGIFwlRwToJEKcPUGor10DmVSGBVJvC0QoFVS4GnNRVYcR94Wv8pxQKrcoH2iQ0GVi0Gns5ktPcUyorLF-e04QVW4svpBLNlM6cwGZV4yy6I7rcUeXbLrInlNSVELHG1Pdv0bIAAlr8usrBnEs9ynDq8ugtWNBcbe6DJd4PeytcFwDJpa5hF4va2my_7DSD3m8jV9n22dmuZrHtGpWT2sei-5Ruw1FBz9mitm7vPxR4qCj34WvvGPUaV571Q5Tm7l9QSWbWGPXRFDSz7yNf-2lr0UDPA1c2Au5u79hUY3rUHwxo2dFn5QvcisMiP6F68lQ1tWIYDbu87V5ddMOjd3ihODrcNSLWDdrBNhY7diynbaee6x1dt8X1qnKWKR_UfIkJI4z8lG-hW" />
+      <img width="960" src="https://kroki.io/bytefield/svg/eNrNWW1v2zYQ_iuEigIxIGqk3uVPcZx4TZE0WZwAw4Z-YCza1iqJBiW3cQ3_rn3fL9uRUhxZttN2S-smQERRvONzD-_I4-Uo5mN0Lx54gWdcYik-Ido5qjvxpyQupyjySdWV8nGJMyYnSY7qLplMpu2-e1GWImt0stmM5zEuPk7Qn90JWq4QPGFkUTclixOW_qoePC_RspvEyJhyVhqoO3pARhC8Vq0FMlxHtSR0kdeGli1KMQMJMR4XvEQGUd9VHx6JVMDAV65tOzRQg99vD3f8rfF2n55Qd8_4YFs_DSn87BlPyQ4BQk7JQAsoiTTJOZMt40cCKJMg-UBrmx7stbbFY98C-sKvJmIw8Kgb7QHqhjvGh8QefINhg0H_zHcqw5SI5CNlDywgVWCrR-VSRuSF8DLlyn1gGWxPLSuM1I1xkqaKqJMms0_a_Eqb39Dmbmija210rW0u06NXyqc6GrYUHzhM4Tn2qd3gZJFy5ZPG8Qe-GEuW8QIJeZ-Uy7EU2bKULC_GQmZdKUpW8iMcxnzSWZVi-xOtPq2sSp7lScbKRORd_Y4oLRBnBcdJjsW8REk-TvKk5IilJZc5aFg1MNxLAD7lS_LaVMQvxYyNknLRtWi48prvvgMzTlkqGhPWwsixwt1zro4zDgF4NJN8zGWBJY_nIx7jTGj56rWzrCwx2-pzkfPVytAEjhI5UgzqqHWdOmidqI7Zp6WtfRF1a-TIAFPU8JQVBcQ-TPG4KM_rdCx3S2stWPKH2mG8oPIY126O7fVdjUjkJS6Sz1w5daVN9YxZlqQgM0-Ah1wUgJObw8EltPENn8xTJs2-yAsBiM31iEfpT7Ur-h6BrpSXsKhYjUjyCcxj-R6gNK5vrgbnF2cI_YLQ8WXv9vxd7_Lq7o_e6dkbo2WChq5CiDRt6A3Imb9pg-u3LSgWRckzPE_MIZ8Iju7OzZ6E_dYswGVxwWUybsMOdAS1YWNqqX3RuISFz1EvE_PPLObTLahODdXxn6D2o5PghG5CtckLQPUoUZjeso8M3bPRBzhoUMw_8lToDXQPNL_BYq8fBVELGn0JFl1HQ-uLbDYHIlExgh1-xFFRzmPY6veBswn5ops6P9JN-3c3N2fvbtHgqn833Iu6uXPvWu2XoZRoSt-IkqcoYzmb8EydmpWqAv3zN7o5G96i3vW5fjllJbuHLQ9cokgmudE6Sdbg3cbRRHXv42Fiu_VZQhsuA-NDGjUPksB1ibNj66HUtbx6Ei-wvOeDt5rjf3Lka_9REDDLR1N1NGdJHKd8HSeQDrWIoFHwvZmw_fCnYmI4k8rLT4Qo22w4Hv3ebEBW-lOxcbkY_naxNzyCHxEe4U8SHoPfKx7gotJdp3XI0M1UpXZB6CDqOZ0q797IT0idnpAqO6H0aStXeVKTEj9wAvuJJPxI7868p6U3dPaq9VzHs0-21BKrMVXMiimTkinW0fpqNIMsEaaD28clJYFFiEngT-o-tvZOGfpuBBeFbUvWPeqOM2IzZEgxz-PN_r8EJBP1h20kkW35vuk5lkdSyPV80z4UEo3B1HhSBcJUcA6CRC2GWS1RqtvuoTjBTVLwYVnBTVfBh_UV3AwgfNgIqnnBTWKwfWCPwU2XwYfzGR0-9Wql9Zt72B0GN7aYwzGz4TSH8Bl1-tbVAF13qA7b5tqFoeU4AJECrh7ci2FLtBFBFH5DSK5s04usyNuHWNeDqjJbZwu2859hb5zaFcT66NZAq-M7er4Q4n2TMm8ja9qogGzIa05q8Udm2lh0_e4rsOzR1YLyVA3cyPlIle_h8AuFjOAlkj3_mWTPbd9la2TU_cJNllj2C9-_9-aku27lnr6V317d9i7Q8LZ3M9xjhxMeptz1tXZo5zJcdH13cnHeh4v79ZUyZdOWiNb3A6dZFtlZsyGV-72cOd72snC9B7RtsXxlybEujDXrYu87R7mSVv9WcWy_8y8TAKo1" alt="Matin Amouzadeh | Java backend developer and computer science student. Java 17, Spring Boot, MySQL and JavaFX." />
+    </picture>
+  </a>
 </p>
 
-<p align="center"><a href="#english-profile">English ↓</a> · <a href="https://github.com/MatinAmouzadeh?tab=repositories">مخزن‌ها</a> · <a href="mailto:Matin4212.4212@gmail.com">ایمیل</a></p>
+<p align="center">
+  <a href="https://github.com/MatinAmouzadeh?tab=repositories">
+    <picture>
+      <source media="(max-width: 680px)" srcset="https://kroki.io/bytefield/svg/eNrVmmtv2zYUhv8KoWGADVgcb6Ikf6rjxk2GuO5it9s69IMi07YaWXIkJU0a5L_vUL7J1xiDL1kQSyQjka8OHx6dQ6fUVT10Ez-q1BypxEziH4iWS5NG80fQzQZICDJuClUvM4de0g8iNGlKgv5gue0mzrJ4WGj0RiMVdc30oY_-qfbR8wuCM1yZ5sVvUEmUn6Hn6iMyqIGqT-PTeHRDcAcqA6VHQoYUDGoJXMksKPSCMETGL_SMwo-x0psc9yYLvbGF3visN1rojZD3pAH1NEviWwUtFmfvmTvtP82eQqW1G-9u1VMv8YYqRfreGy957iXx8DlLvCjtxcmwmvpeqP4qkfJLFq820_LLC9Z3eVEw9LIgjqqTfhDFVor8-5vAN2_Uz0AlJcwq2K7AkZa1jQcv74aqG3ilUaJ6KknNRHXvfdU1h3He0bhafl7qP4oj9fJi5A-SqceJoXJjgqU4n5uh0ajVha3rcZSZafATLEHJtN7zhkEId9wHMGAUpyPPV5V2owll81r170MvqdTjKI1DL63Mrpje_WM6AZbuMFRZBvTpK4KoD6NgaYGxjQ-XnYvPZ6hW71x-uez8vSxa0DWqa3XXdumyasz2q9taq5tgDZcWaHqRP4gTZAD4-kk4QR9bXxAjTBpLjDILk_FjWGzOKXVJ3jwl1Z6CSovY20A92wxq0VTTQWz52gzv21Yb5lib5fr8U6t92WldX563V2aXTCVT4hQ01xrkXC5q5mJZcfqUZmpo3geVturHCn2-rNSSwAsrKaxAM1VJ0NtNppnrFGNx4LuqszWMjLwYepkqUYdhglxRNnLfNvJgCp-rXWQ0OaID54GyC_4HRRRqiNIveRlB5WsTCmRASVMgMRCzp9SLtDitjYZFhTtrMaeQYD5vC4NI-d4IGUl8D9AttH-PwRNP_qDZWCLwKAiyN8pgp9WpXaF2p3a9giD7PzHINzJoI4LdkGIXAWVYYNvkGPDDDDtQ51c2MBmaAjFMsWPqFmwjC8sQLjax_XULli7l9sGwnFFJc-Me2jNSy3lDWDZaV1etP8-vt_lFl5yYSWs3x0htuUqlA5BRXtcnFzOId9jsTHnTAhqZBx99RkT7TTgCkGipDXgVTRfxO6AZW3C7A2TTJoWlcMfhIg638C0E188lP4JjPSTC7G0zfPnxwzbHenKI9Yt1B8-6FmJAkN1hCyCkSMJZgwuOFsDlSH_m4Eq01Ab3yOaYficEpIFU29wWAtiOZPsldTX-Z0Jsnw3GDjcb2NbTceVF_Xuvr9AweNyUpjApX4n4Gbb2IFQQoiW1B16iUNxDftxV6OYJfjOVbhTnyu02pBzLPYjTOQiI-9178JalUCHXaKm7Z_bZsqHoqqH2kRqtS4Jciemvy-kPtdyJVMeZe0hmyaJ_nLhHjgv-kRPIpsjUG25-A1kugq4nS3c-7sT9kMKYQmLCXht2For7YIUUGZBdb1lPvLhLcXgW6u32RhQWpJwaBRhqMwmc2ociAbregQSOHXvNoODYuU1dzuGFYBHXIgubJc45JztjYYlju4i2nwSjbDMdRUWnp4NvoUPIg9Eh5E505PtNq3RIyaUlhBTEdW174U06DTN3o8Phx6TjotO82sxFUcvpudjy_uC2dTAubGuX9we2nbVccJdICoZ0meSuyxa4mAR1a7goRJnMQoKyC1FID5bDQ-GyGluTiv-34HAtlsIip44N2yqECVBdNEri71BKN2-mCptsTrioINPZKcwGdbZnXH6Q-Hrjv-rP03BfD-Xm-RsUMF0JFFbMac2SNeHar6xzkW8o78Okep3HmQoRXPEQ6EW3qIo78y3A1-IEAH1_sfW10ory7ybSCkrieJhu0SbEMbV5EZDmPQ1VNCWtuLMLqpBlOwMqBSYbFybECpzRPS7MLWmqFuTYR90A3P--dGGlzOfddU7xDY9-5SCEfoPPPMtau71zaG_DdnA3-V7sGu99Kn_Tan1a8tMFVSfzN3Uv9AGBLE4qsLaDKNsm7fju5iwJ_Fs4Ku9WJSs-h705p8NO4nX2_7VDccG8PbfzrVyKdDys_z9DCl7-Fy407y4=" />
+      <img width="960" src="https://kroki.io/bytefield/svg/eNrNmv1TozgYx_-VDDc3Y2dKLm8Q6E-rXV29sds9W_fu9mZ_QJq2rBS6gK6u4_9-TyhFpC86d22tYwuJkHx58snD8yQeDNQQXcV3KjWnKjGT-AeijYOi0vwRDLIxcm0yqwrVMDMnXjIKIlRUJcFoXK-7irMsnlQqvelURQMzvR2hf1oj9PCI4AhXpvnpVygkys_QQ-sOGdRArfvZYda74VoOFMZK94QMQSwoJXAl0yfDIAyR8Qs9ovBjLLRmz1qzK62JamvcLVujldYIeU9OoJxmSXytoMbi7D1z5-2n2X2otHbj3bW6HybeRKVI33vlJQ_DJJ48ZIkXpcM4mbRS3wvVXwek8ZjFi9W08fiI9V1eFEy8LIijVtEOothKkX9zFfjmlfoZqOQAsyaWTfimDW3j8eO7iRoE3sE0UUOVpGaiBje-GpiTOG9oVmw81NqP4kg9Phr5g2TqrjAUL-wu2JMZTk4O20LqchxlZhr8BEtQOi8PvUkQwh03AXQYxenU81Wzd9KBc_NCjW5CL2m24yiNQy9tllfM7_5RDIBtEagKVZYBffqKIBpBL9i2wNjGh7P-6eUROmz3zz6f9f-ui3ZhSBZUH7Zd6dKaaoLZZnVbS3UTrOHSAk0v8sdxggwAXz8JJ-hj9zNihNlGjVFOMSkwrXDKKMc54XNUXVKQSqvcS8CerSb1yVZCznvJG1o3xBs31opB1na5OP7U7Z31uxdnx7368Ap7LpmKqubDE3JsP9fMRV1xep9mamLeBM2eGsUKXZ41D5PAC5spTEEzVUkwfJ1MM9cpZuLAebXKSYyM_DT0MnXAKIXhQpTZDSN3b1MPRvGhNUBGhyM6dm4pO-V_UEShhCj9nJ8jKHzpwAkZU9IRSIxF-Zx6nlYH9uTEosItawrfDFOFP9WFQaR8b4qMJL4B7p7Vf4vBGRd_0HQ8h5BZ7gy3LWPIpFX2s1cg9rv9w3PU6x9eLHDIpCg17z-Jgrt4BYgSEeyGFLsIUMMCS5NjYBAz7ECZn0sAMzQFYphix9Q1WCIL2yFcbGL5ZQ2bLuVyW2wKR-IdoGkRjveRzJPu-Xn3z-NFLi3C8N5gab3EpW1LLFeA6QBnlLf1AdwQhD6sPFLesQBI5sFHHxHR_hO-gUlUqwNkRcdF_DsArecAYA2AdyhB7ncOF3G4ha-BuH1s821BLKkFj799iiWEE3J_MT77-MFYUExKxXvgXt0XOHZcCEuWYwwQsu_YAgwpsuGo0QVvC-hypD9P6NqoVgf32J0Z_04IUAOr0lwXDEjHZptldTEZYISvHw22xdHAUg_HuReNbryRQpPgblXOwqqZ4NLwf-Yn_69QQYiW1Bt7iULxEPnxQKGre_jNVLpSnGWttyHMf3sD4nRCAuJ-9269uhRqkyVa2u6RPKobii4aahN50rKMCKYR_bWeC1HJC6m5r5r7SLeas8vCP87e1sXTcAKpFZm7w5WTF9pH0HQxdZ_6LQxEKn06NuYvdlsG5T5YIUUGpNrr5pMjdslCu9dbjUJVylujAF2tIUHaWyNB2q8gQWCLLukU4g54IiooeEki5ezdOqfCOebktVRwynftIXp-EkyzlXA8U_T2cPDVcPB8NXArcEDTr4CDY0cu6RTe-ty2XAlc2NSmgttVOoo483V0PFuR2zodp_3O-Wouqlrenos1rw-ex4nb4YKLV3GRx0aLXNjUkQAEY8x2mKDPlluLmG4tFxYRexOc9VQIJlADNE3ib3CW1scDxM6X8GZB2nxEiI2rOQ_Nac8NVHktUWd90uMHia_X4Vu-7oq6eVd-GTwk2nXThXf1Yt4P-UcZIL002US-wrsJq-rJFmcqRHDFbaDJr8mi5Yotc8gL845hubkA90JpSfluQdpESRxP0nXiXHeX4rwIcPPuJyqa41ZJwHJZiDMxpg6pzO96-sQdxvMNn1r69N-Sp3Ueo1DE-U5X4za_UlydLuXQcyHeYt9FO3-E0G_weUp3KistrFwW27bTkXy2MrnO6eQro4vLNMIpRe7W6XS7n2r-uroUY5Wqdutz2l7oAwJZnDRhegdRtk7a7j3OURL41_CtvGuVLLidXNteuZ1C0Y7dzuY3ASrjb5Xjv09up7rNB1aU9ulsU3q5iQRnMndJmwJgSb7gvmAcF4sN24Ys3wp38xCxe3nRPs6tVmzmf7o8Oj9ro9rG79fGQaSDfP0PKILYjX8Bp7AxaQ==" alt="Public GitHub snapshot on 30 Nov 2026. 4 repositories, 4 stars, 54 followers, following 49. Java 96.1%, CSS 1.5%, JavaScript 1.3%, HTML 1.1%. Featured projects: hotel-management-service and oop-projects." />
+    </picture>
+  </a>
+</p>
 
-<div dir="rtl" lang="fa">
+<p align="center">
+  <a href="https://github.com/MatinAmouzadeh/hotel-management-service">Hotel Management Service</a> &nbsp;·&nbsp;
+  <a href="https://github.com/MatinAmouzadeh/oop-projects">OOP Projects</a> &nbsp;·&nbsp;
+  <a href="https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems">Java Fundamentals</a> &nbsp;·&nbsp;
+  <a href="mailto:Matin4212.4212@gmail.com">Email</a>
+</p>
 
-# سلام، من متین عموزاده‌ام 👋
+<details dir="rtl" lang="fa">
+<summary><strong>دربارهٔ من و پروژه‌هایم</strong></summary>
+<div dir="rtl">
 
-دانشجوی کامپیوترم و با جاوا بک‌اند می‌سازم. چیزی که در طراحی سیستم‌های اطلاعاتی دوست دارم، تبدیل یک اتفاق روزمره به چند تصمیم دقیق در کد است. مثلاً وقتی پذیرش هتل یک اتاق را رزرو می‌کند، وضعیت اتاق چه می‌شود و هزینهٔ اقامت کجا ثبت می‌شود؟
+دانشجوی کامپیوترم و با جاوا بک‌اند می‌سازم. در پروژهٔ هتل، از یک برنامهٔ JavaFX با ذخیره‌سازی در فایل شروع کردم و بعد همان مسئله را با Spring Boot و MySQL پیاده کردم.
 
-## پشت میز پذیرش هتل
-
-اولین نسخهٔ [سیستم مدیریت هتلم][hotel] را با JavaFX نوشتم و اطلاعات مهمان‌ها، اتاق‌ها و رزروها را در فایل نگه داشتم. در نسخهٔ دوم، همان فرایند را با **Java 17، Spring Boot و MySQL** پیاده کردم. حالا یک درخواست ثبت رزرو، آزاد بودن اتاق‌ها را بررسی می‌کند، هزینه را از روی تعداد شب‌ها و نرخ هر اتاق حساب می‌کند و یک پرداخت در انتظار می‌سازد. تغییر وضعیت اتاق‌ها و ثبت پرداخت در یک تراکنش انجام می‌شوند. برای طراحی نسخهٔ بعدی هم مدل دامنه و نمودار زمینهٔ سیستم را منتشر کرده‌ام.
-
-[نسخهٔ فایل‌محور][desktop] · [کد ثبت رزرو][save] · [مدل اولیهٔ دامنه][domain] · [نمودار زمینهٔ سیستم][context]
+- **پشت میز پذیرش.** وقتی مهمانی چند اتاق می‌گیرد، سرویس رزرو آزاد بودن اتاق‌ها را بررسی می‌کند، هزینهٔ اقامت را حساب می‌کند و در همان تراکنش اتاق‌ها را رزرو و یک پرداخت در انتظار ثبت می‌کند. [کد ثبت رزرو](https://github.com/MatinAmouzadeh/hotel-management-service/blob/c4c64f1a93dccd700a26e87da33c94a9eacc6618/springboot-version/src/src/main/java/com/matinsoft/hotel/service/impl/ReservationServiceImpl.java#L53-L140) · [مدل دامنه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Initial_Domain_Model.pdf) · [نمودار زمینه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Context_Diagram.pdf)
+- **پروژه‌های دسکتاپ.** برای ماشین‌حساب JavaFX کلاس `BigInt` نوشتم تا با عددهای بزرگ کار کند. در برنامهٔ نقاشی می‌شود شکل را هنگام کشیدن دید و پس از رسم آخرین تغییر را برگرداند. در آجرشکن، به بازی آموزشی استاد غلامعلی ایرانی و AsenaTechAcademy قابلیت چندتوپی و مرحله‌های تازه اضافه کردم. [ماشین‌حساب](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-calculator) · [نقاشی](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-paint-app) · [بازی اصلی](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid)
+- **مسیر یادگیری.** روی طراحی پایگاه داده، Spring Data JPA و معماری لایه‌ای تمرکز دارم. با Maven و Git کار می‌کنم، برای رابط پروژه‌ها HTML، CSS و JavaScript تمرین می‌کنم و Python را از پایه برای ورود به هوش مصنوعی می‌خوانم. امنیت و شبکه هم از علاقه‌هایم هستند. [آرشیو تمرین‌های جاوا](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems)
 
 </div>
-
-<details>
-<summary><strong>مسیر یک رزرو در کد · Trace a booking</strong></summary>
-
-```mermaid
-flowchart TD
-    request["POST /api/reservation"] --> check{"Rooms free and stay valid?"}
-    check -->|No| reject["Reject request"]
-    check save@-->|Yes| booking["Save reservation"]
-    booking room@--> rooms["Rooms · RESERVED"]
-    booking pay@--> payment["Payment · PENDING"]
-    booking log@--> history["Activity history"]
-    save@{ animation: slow }
-    room@{ animation: slow }
-    pay@{ animation: slow }
-    log@{ animation: slow }
-    classDef api fill:#183E43,stroke:#719A91,color:#F9F1DC
-    classDef rule fill:#F3E4C6,stroke:#A17B4E,color:#342B24
-    classDef ok fill:#D8ECE1,stroke:#508676,color:#19382D
-    classDef stop fill:#F6D9CD,stroke:#B87965,color:#432B24
-    class request,booking api
-    class check rule
-    class rooms,payment,history ok
-    class reject stop
-```
-
 </details>
 
-<div dir="rtl" lang="fa">
+<details lang="en">
+<summary><strong>About me &amp; project notes</strong></summary>
 
-## از ماشین‌حساب تا بازی
+I’m a computer science student building Java backends. My hotel project started as a [file-based JavaFX application](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/file-based-version). I later rebuilt it with Spring Boot, Spring Data JPA and MySQL.
 
-- **[ماشین‌حساب JavaFX][calc]** · برای محاسبه با عددهای بزرگ کلاس [BigInt][bigint] را نوشتم. می‌شود تاریخچهٔ محاسبات را هم ذخیره کرد و بعد دوباره خواند.
-- **[دفتر نقاشی JavaFX][paint]** · با کشیدن ماوس پیش‌نمایش شکل را می‌بینی و بعد از رسم می‌توانی آخرین تغییر را برگردانی.
-- **[بازی آجرشکن][game]** · به [بازی آموزشی استاد غلامعلی ایرانی و AsenaTechAcademy][original] چندتوپی و مرحله‌های تازه اضافه کردم. [ویرایشگر نقشهٔ اصلی][map] هم کنار بازی قرار دارد.
-- **[تمرین‌های پایهٔ جاوا][basics]** · آرشیو شروع مسیرم با ۱۷۷ فایل جاوا در مجموعهٔ مسئله‌های شماره‌دار، [صورت تمرین‌ها][problems] و ۱۵ فایل تمرینیِ دیگر.
+- **Hotel reservations.** A single transaction checks room availability, calculates the stay, marks rooms as reserved and creates a pending payment. [Read the service method](https://github.com/MatinAmouzadeh/hotel-management-service/blob/c4c64f1a93dccd700a26e87da33c94a9eacc6618/springboot-version/src/src/main/java/com/matinsoft/hotel/service/impl/ReservationServiceImpl.java#L53-L140) · [Explore the system design](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/springboot-version/docs/analysis-design)
+- **Desktop Java.** I wrote a `BigInt` class for my calculator and added shape previews and undo to my paint app. I also added multiball and levels to GholamAli Irani and AsenaTechAcademy’s teaching game. [Explore the projects](https://github.com/MatinAmouzadeh/oop-projects) · [Original game](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid)
+- **What I’m learning.** My current focus is database design and layered architecture. I use Maven and Git, practice frontend fundamentals and study Python with a longer-term interest in AI for management systems. I’m also interested in security and networking. [Java practice archive](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems)
 
-## این روزها
-
-در پروژه‌های دسکتاپ با طراحی شیءگرا و JavaFX کار کرده‌ام. حالا روی Spring Data JPA، طراحی پایگاه داده و جدا کردن منطق برنامه از رابط کاربری تمرکز دارم. ابزارهای روزمره‌ام Maven و Git هستند. HTML، CSS و JavaScript را در حد نیاز پروژه‌هایم تمرین می‌کنم. Python را هم از پایه یاد می‌گیرم تا در آینده بتوانم از داده‌های یک سیستم مدیریتی برای کمک به تصمیم‌گیری استفاده کنم. امنیت و شبکه هم از علاقه‌هایم هستند.
-
-</div>
-
----
-
-<a name="english-profile"></a>
-
-## English
-
-I’m **Matin Amouzadeh**, a computer science student building backends in Java. My hotel management project started as a JavaFX application that stored guests, rooms and reservations in files. Rebuilding it with Spring Boot and MySQL gave me a concrete design problem to work through. When a receptionist books several rooms, how do their statuses, the price of the stay and the payment record stay in sync?
-
-In my [reservation service][save], one transaction reserves the rooms, totals their nightly rates over the stay, creates a pending payment and records the activity. I published the [domain model][domain] and [context diagram][context] as design work for the next version of the [hotel information system][hotel].
-
-| Explore | What I worked on |
-| --- | --- |
-| [JavaFX calculator][calc] | A custom [BigInt class][bigint] for large-number arithmetic and a calculation history you can save and reload. |
-| [JavaFX paint app][paint] | Mouse-driven shape previews and undo. |
-| [Brick Breaker][game] | I added levels and multiball to [GholamAli Irani and AsenaTechAcademy’s teaching game][original]. The repository also includes the [original map editor][map]. |
-| [Java fundamentals][basics] | 177 Java files in the numbered problem set, the [problem statements][problems] and 15 miscellaneous practice files. |
-
-I’m working on **Spring Data JPA, database design and layered architecture**. I use Maven and Git, practice basic HTML, CSS and JavaScript, and study Python with a longer-term interest in AI for management decisions. I’m also interested in security and networking.
-
-[Matin4212.4212@gmail.com](mailto:Matin4212.4212@gmail.com) · [GitHub](https://github.com/MatinAmouzadeh)
-
-[hotel]: https://github.com/MatinAmouzadeh/hotel-management-service
-[desktop]: https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/file-based-version
-[save]: https://github.com/MatinAmouzadeh/hotel-management-service/blob/c4c64f1a93dccd700a26e87da33c94a9eacc6618/springboot-version/src/src/main/java/com/matinsoft/hotel/service/impl/ReservationServiceImpl.java#L53-L140
-[domain]: https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Initial_Domain_Model.pdf
-[context]: https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Context_Diagram.pdf
-[calc]: https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-calculator
-[bigint]: https://github.com/MatinAmouzadeh/oop-projects/blob/main/javafx-calculator/src/com/matin/calculator/backend/BigInt.java
-[paint]: https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-paint-app
-[game]: https://github.com/MatinAmouzadeh/oop-projects/tree/main/improved-java-game
-[original]: https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid
-[map]: https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGames-Paranoid-MapDesigner
-[basics]: https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems
-[problems]: https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems/blob/main/problem-set/Problem_Statements.pdf
+</details>
