@@ -1,3 +1,13 @@
+# Matin Amouzadeh · متین عموزاده
+
+Java backend projects and object-oriented programming exercises. | پروژه‌های بک‌اند جاوا و تمرین‌های برنامه‌نویسی شیءگرا.
+
+| Project / پروژه | What to look at / نقطهٔ شروع |
+| --- | --- |
+| [Hotel Management Service](https://github.com/MatinAmouzadeh/hotel-management-service) | Compare file-based storage with a Spring Boot and MySQL backend. / مقایسهٔ نسخهٔ فایل‌محور و بک‌اند Spring Boot و MySQL. |
+| [OOP Projects](https://github.com/MatinAmouzadeh/oop-projects) | Explore desktop projects in Java and JavaFX. / نمونه‌پروژه‌های دسکتاپ Java و JavaFX. |
+| [Java Fundamentals Problems](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems) | Browse introductory Java exercises. / تمرین‌های مقدماتی جاوا. |
+
 <p align="center">
 <a href="https://github.com/MatinAmouzadeh/hotel-management-service/blob/c4c64f1a93dccd700a26e87da33c94a9eacc6618/springboot-version/src/src/main/java/com/matinsoft/hotel/service/impl/ReservationServiceImpl.java#L53-L140">
   <picture>
