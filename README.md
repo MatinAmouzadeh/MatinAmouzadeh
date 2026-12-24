@@ -1,6 +1,8 @@
 # Matin Amouzadeh · متین عموزاده
 
-Java backend projects, object-oriented programming and Python fundamentals. | پروژه‌های بک‌اند جاوا، برنامه‌نویسی شیءگرا و مبانی پایتون.
+Software Engineering undergraduate at the University of Bonab · Java backend, systems analysis and database design. | دانشجوی مهندسی نرم‌افزار دانشگاه بناب؛ بک‌اند جاوا، تحلیل سیستم و طراحی پایگاه داده.
+
+**Current focus / تمرکز فعلی:** translating business rules into data models and reliable backend workflows in a collaborative management-system project (design stage, private repository). Python and linear algebra are ongoing areas of study. / تبدیل قواعد کسب‌وکار به مدل داده و گردش‌کار قابل اتکا در یک پروژه تیمی مدیریتی (مرحله طراحی، مخزن خصوصی)؛ در کنار ادامه یادگیری پایتون و جبر خطی.
 
 | Project / پروژه | What to look at / نقطهٔ شروع |
 | --- | --- |
@@ -50,7 +52,7 @@ Java backend projects, object-oriented programming and Python fundamentals. | پ
 
 <div dir="rtl" lang="fa">
 
-**سلام، من متین عموزاده‌ام.** دانشجوی کامپیوترم و با جاوا بک‌اند می‌سازم. اولین نسخهٔ سیستم هتلم اطلاعات را در فایل ذخیره می‌کرد. وقتی آن را با Spring Boot و MySQL بازنویسی کردم، یک مسئله برایم جدی شد: اگر پذیرش دو اتاق را با هم رزرو کند، وضعیت اتاق‌ها و مبلغ پرداخت چطور هماهنگ می‌مانند؟
+**سلام، من متین عموزاده‌ام.** دانشجوی مهندسی نرم‌افزار دانشگاه بنابم و روی تحلیل، طراحی داده و توسعه بک‌اند جاوا کار می‌کنم. اولین نسخهٔ سیستم هتلم اطلاعات را در فایل ذخیره می‌کرد. وقتی آن را با Spring Boot و MySQL بازنویسی کردم، یک مسئله برایم جدی شد: اگر پذیرش دو اتاق را با هم رزرو کند، وضعیت اتاق‌ها و مبلغ پرداخت چطور هماهنگ می‌مانند؟
 
 </div>
 
@@ -76,7 +78,7 @@ Two rooms, two nights, one transaction. The service totals the nightly rates, ma
 
 - **سیستم هتل.** از نسخهٔ JavaFX با ذخیره‌سازی فایل‌محور به یک API با Spring Boot و Spring Data JPA رسیدم. برای نسخهٔ بعدی، دامنه و تعامل هتل با سامانه‌های بیرونی را هم مدل کردم. [نسخهٔ دسکتاپ](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/file-based-version) · [مدل دامنه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Initial_Domain_Model.pdf) · [نمودار زمینه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Context_Diagram.pdf)
 - **جاوا روی دسکتاپ.** برای ماشین‌حساب کلاس `BigInt` نوشتم. در برنامهٔ نقاشی، شکل هنگام کشیدن ماوس پیش‌نمایش دارد و می‌شود آخرین تغییر را برگرداند. به بازی آجرشکن آموزشی استاد غلامعلی ایرانی و AsenaTechAcademy هم چندتوپی و مرحله‌های تازه اضافه کردم. [ماشین‌حساب](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-calculator) · [نقاشی](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-paint-app) · [بازی اصلی](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid)
-- **قدم بعدی.** روی طراحی پایگاه داده و معماری لایه‌ای کار می‌کنم. از Maven و Git استفاده می‌کنم و HTML، CSS و JavaScript را در پروژه‌هایم تمرین می‌کنم. یادگیری Python را برای کار با هوش مصنوعی در سیستم‌های مدیریتی شروع کرده‌ام. امنیت و شبکه هم از علاقه‌هایم هستند. [تمرین‌های جاوا](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems) · [تمرین‌های پایتون](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems)
+- **مسیر فعلی.** در یک پروژه تیمی مدیریتی روی قواعد کسب‌وکار، مدل موجودیت–رابطه، سناریوهای آزمون و آماده‌سازی ادغام دامنه‌ها کار می‌کنم. این پروژه هنوز در مرحله طراحی است. از Maven و Git استفاده می‌کنم و HTML، CSS و JavaScript را در پروژه‌هایم تمرین می‌کنم. یادگیری Python را برای کار با هوش مصنوعی در سیستم‌های مدیریتی شروع کرده‌ام. امنیت و شبکه هم از علاقه‌هایم هستند. [تمرین‌های جاوا](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems) · [تمرین‌های پایتون](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems)
 
 </div>
 </details>
@@ -84,12 +86,12 @@ Two rooms, two nights, one transaction. The service totals the nightly rates, ma
 <details lang="en">
 <summary><strong>About me in English</strong></summary>
 
-I’m Matin, a computer science student building Java backends. My hotel project began as a JavaFX desktop application that wrote records to files. Rebuilding it with Spring Boot and MySQL gave me a question worth designing around. How do two rooms, one reservation and one payment stay in sync? The sample receipt above follows that transaction. [Hotel system design](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/springboot-version/docs/analysis-design).
+I’m Matin, a Software Engineering undergraduate at the University of Bonab, focused on systems analysis, data modeling, and Java backend development. My hotel project began as a JavaFX desktop application that wrote records to files. Rebuilding it with Spring Boot and MySQL gave me a question worth designing around. How do two rooms, one reservation and one payment stay in sync? The sample receipt above follows that transaction. [Hotel system design](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/springboot-version/docs/analysis-design).
 
 My desktop projects include a calculator with a custom `BigInt` class, a paint app with undo, and an extension of GholamAli Irani and AsenaTechAcademy’s Brick Breaker. I added levels and multiball to their game. [Desktop projects](https://github.com/MatinAmouzadeh/oop-projects) · [Original game](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid).
 
-I’m studying database design and layered architecture. I’m also learning Python to explore how AI can support management decisions, alongside my interests in security and networking. [Python exercises](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems).
+My current team project focuses on business rules, entity–relationship modeling, test scenarios and preparing domain integration. It is still in design. I’m also learning Python to explore how AI can support management decisions, alongside my interests in security and networking. [Python exercises](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems).
 
 </details>
 
-<p align="center"><a href="mailto:Matin4212.4212@gmail.com">Matin4212.4212@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/MatinAmouzadeh?tab=repositories">All repositories</a></p>
+<p align="center"><a href="mailto:Matin4212.4212@gmail.com">Matin4212.4212@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/MatinAmouzadeh?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/%D9%85%D8%AA%DB%8C%D9%86-%D8%B9%D9%85%D9%88%D8%B2%D8%A7%D8%AF%D9%87-943a9b455/">LinkedIn</a></p>
