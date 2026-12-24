@@ -1,12 +1,13 @@
 # Matin Amouzadeh · متین عموزاده
 
-Java backend projects and object-oriented programming exercises. | پروژه‌های بک‌اند جاوا و تمرین‌های برنامه‌نویسی شیءگرا.
+Java backend projects, object-oriented programming and Python fundamentals. | پروژه‌های بک‌اند جاوا، برنامه‌نویسی شیءگرا و مبانی پایتون.
 
 | Project / پروژه | What to look at / نقطهٔ شروع |
 | --- | --- |
 | [Hotel Management Service](https://github.com/MatinAmouzadeh/hotel-management-service) | Compare file-based storage with a Spring Boot and MySQL backend. / مقایسهٔ نسخهٔ فایل‌محور و بک‌اند Spring Boot و MySQL. |
 | [OOP Projects](https://github.com/MatinAmouzadeh/oop-projects) | Explore desktop projects in Java and JavaFX. / نمونه‌پروژه‌های دسکتاپ Java و JavaFX. |
 | [Java Fundamentals Problems](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems) | Browse introductory Java exercises. / تمرین‌های مقدماتی جاوا. |
+| [Python Fundamentals Problems](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems) | Explore Python fundamentals and programming exercises. / تمرین مبانی پایتون و حل مسئله. |
 
 <p align="center">
 <a href="https://github.com/MatinAmouzadeh/hotel-management-service/blob/c4c64f1a93dccd700a26e87da33c94a9eacc6618/springboot-version/src/src/main/java/com/matinsoft/hotel/service/impl/ReservationServiceImpl.java#L53-L140">
@@ -68,7 +69,7 @@ Two rooms, two nights, one transaction. The service totals the nightly rates, ma
 
 - **سیستم هتل.** از نسخهٔ JavaFX با ذخیره‌سازی فایل‌محور به یک API با Spring Boot و Spring Data JPA رسیدم. برای نسخهٔ بعدی، دامنه و تعامل هتل با سامانه‌های بیرونی را هم مدل کردم. [نسخهٔ دسکتاپ](https://github.com/MatinAmouzadeh/hotel-management-service/tree/main/file-based-version) · [مدل دامنه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Initial_Domain_Model.pdf) · [نمودار زمینه](https://github.com/MatinAmouzadeh/hotel-management-service/blob/main/springboot-version/docs/analysis-design/Context_Diagram.pdf)
 - **جاوا روی دسکتاپ.** برای ماشین‌حساب کلاس `BigInt` نوشتم. در برنامهٔ نقاشی، شکل هنگام کشیدن ماوس پیش‌نمایش دارد و می‌شود آخرین تغییر را برگرداند. به بازی آجرشکن آموزشی استاد غلامعلی ایرانی و AsenaTechAcademy هم چندتوپی و مرحله‌های تازه اضافه کردم. [ماشین‌حساب](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-calculator) · [نقاشی](https://github.com/MatinAmouzadeh/oop-projects/tree/main/javafx-paint-app) · [بازی اصلی](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid)
-- **قدم بعدی.** روی طراحی پایگاه داده و معماری لایه‌ای کار می‌کنم. از Maven و Git استفاده می‌کنم و HTML، CSS و JavaScript را در پروژه‌هایم تمرین می‌کنم. یادگیری Python را برای کار با هوش مصنوعی در سیستم‌های مدیریتی شروع کرده‌ام. امنیت و شبکه هم از علاقه‌هایم هستند. [تمرین‌های من](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems)
+- **قدم بعدی.** روی طراحی پایگاه داده و معماری لایه‌ای کار می‌کنم. از Maven و Git استفاده می‌کنم و HTML، CSS و JavaScript را در پروژه‌هایم تمرین می‌کنم. یادگیری Python را برای کار با هوش مصنوعی در سیستم‌های مدیریتی شروع کرده‌ام. امنیت و شبکه هم از علاقه‌هایم هستند. [تمرین‌های جاوا](https://github.com/MatinAmouzadeh/Java-Fundamentals-Problems) · [تمرین‌های پایتون](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems)
 
 </div>
 </details>
@@ -80,7 +81,7 @@ I’m Matin, a computer science student building Java backends. My hotel project
 
 My desktop projects include a calculator with a custom `BigInt` class, a paint app with undo, and an extension of GholamAli Irani and AsenaTechAcademy’s Brick Breaker. I added levels and multiball to their game. [Desktop projects](https://github.com/MatinAmouzadeh/oop-projects) · [Original game](https://github.com/AsenaTechAcademy/Irani-OOP-in-Java-gGame-Paranoid).
 
-I’m studying database design and layered architecture. I’m also learning Python to explore how AI can support management decisions, alongside my interests in security and networking.
+I’m studying database design and layered architecture. I’m also learning Python to explore how AI can support management decisions, alongside my interests in security and networking. [Python exercises](https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems).
 
 </details>
 
