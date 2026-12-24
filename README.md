@@ -39,6 +39,13 @@ Java backend projects, object-oriented programming and Python fundamentals. | پ
     <img width="960" src="https://kroki.io/bytefield/svg/eNqllV1v2jAUhv_KkXcDEsn8kYSEu3Zrp05lrVapN1MvDDGQLrGR7VJatP8-JzErn1LLJBTj1-b1cw7HJ51cTGCklsIEc6EDrZ6BdDteDJ6L3M4gS3ArlWJig4rraSHBS7qYzna1kbJWVRsin8-FzAOzmMKvwRRWf8CNWowtrAZLQBjB4KUd2gORO9FNZqI2B5SmbqLdxsiNk6IsAX26jC7pRYac04PzsmLpvZg3o3G9V0kbTHhVlE65Oh_CbSmWMFRS9b4oaVTJTe-reOT3T3DHpWlXKvcwcz4WawNTvApABIfpWnn2YAnGb0SEEkITNy-FtS6VtUchp-6XIYkdKPp-dn8G8Bng9ufN-fXFEO5uru-vfnxDR0JI6F4I0hn3znTBy03unnGPwAhdTLaZGdkl7rP3EAc4zBpivuBw-SRzXglpeWl2UaMoa1nj_v-ykjiku7RRuk_rsEi_D_KpGgktcmgY3Rbh4Vx5Dax2h0yUrgA1X0tuRacfU6CkC2bMS9EJM9JFO3XI2lhY-laI8UYZEuLLkBxIoapzZ1_qRV-Tb76E-prMDhtT_B7jMKX71pR45vgIc3Qi87oISXLYmLGTmZmvGXrEmrITmaO0NT6S5uj0NDflXR96xJrhE5GTZK_3bSFnH0GurefceawGOaBhmjCIFhtXSCpZNzVjtfotNp1axXd7VF_-f1pZSPGoXBtHWrlGsL0w5vM9PedmxrXm9R8M8RZmso7_6B3NMAZG13eUhJG_oxtRYSBx_cFDCnhG2IKwjwZIm07zwQCbBD90O9I1v-Y1mfa7fwHAURc_" alt="Java Fundamentals — 177 Java files in the numbered problem set. Open the repository." />
   </picture>
 </a>
+<br />
+<a href="https://github.com/MatinAmouzadeh/Python-Fundamentals-Problems">
+  <picture>
+    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/MatinAmouzadeh/MatinAmouzadeh/main/python-fundamentals-card-mobile.svg" />
+    <img width="960" src="https://raw.githubusercontent.com/MatinAmouzadeh/MatinAmouzadeh/main/python-fundamentals-card.svg" alt="Python Fundamentals — core syntax and programming exercises. Open the repository." />
+  </picture>
+</a>
 </p>
 
 <div dir="rtl" lang="fa">

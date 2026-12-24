@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="88" viewBox="0 0 960 88" role="img" aria-labelledby="title desc">
+<title id="title">Python Fundamentals</title><desc id="desc">Core syntax and programming exercises</desc>
+<rect width="960" height="88" rx="4" fill="#A8DDF7"/>
+<g fill="#121126"><text x="30" y="25" font-family="IBM Plex Mono,Consolas,DejaVu Sans Mono,monospace" font-size="10.8" font-weight="600" letter-spacing="1.15">PYTHON  /  PROBLEM SOLVING</text>
+<text x="30" y="62" font-family="Inter,Arial,DejaVu Sans,sans-serif" font-size="31" font-weight="730" letter-spacing="-0.9">Python Fundamentals</text>
+<text x="449" y="57" font-family="Inter,Arial,DejaVu Sans,sans-serif" font-size="15.2" font-weight="480">Core syntax and exercises</text></g>
+<g transform="translate(752 21) scale(0.91)" fill="none" stroke="#121126" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="72" height="43" rx="5" stroke-width="2.5"/><path d="M1 15h72 M10 10h2 M18 10h2 M23 23l-8 7 8 7 M30 39l8 -18 M45 23l8 7 -8 7" stroke-width="2.7"/></g>
+<path d="M863 4v80" fill="none" stroke="#121126" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 5" opacity=".6"/>
+<g transform="translate(900 32) scale(1.4)"><path d="M0 15 15 0M2 0h13v13" fill="none" stroke="#121126" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
